@@ -1,0 +1,5 @@
+{
+  "name": "AgroExpert: Intelligent Crop & Irrigation Advisor",
+  "description": "An AI-powered expert system for crop selection and irrigation scheduling with adaptive learning and uncertainty management.",
+  "requestFramePermissions": ["geolocation"]
+}
